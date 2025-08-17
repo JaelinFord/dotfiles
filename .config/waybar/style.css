@@ -1,0 +1,127 @@
+/* --- Global Settings --- */
+* {
+  font-family: JetBrainsMono Nerd Font;
+  font-size: 14px;
+  min-height: 0;
+  padding-left: 0px;
+  padding-right: 0px;
+  padding-bottom: 0px;
+}
+
+
+/* --- Waybar Container --- */
+#waybar {
+  background: transparent;
+  margin: 0px;
+  font-weight: 500;
+}
+
+
+/* --- Left Modules --- */
+#workspaces,
+#cpu,
+#memory {
+  background-color: #080808;
+  padding: 0.3rem 0.7rem;
+  margin: 5px 0px;
+  border-radius: 0px;
+  min-width: 0;
+  border: 1px solid #f2f2f2;
+}
+
+#workspaces {
+  padding: 2px;
+  margin-left: 5px;
+}
+
+#workspaces button {
+  color: #8f8f8f;
+  padding: 0.3rem 0.6rem;
+  background: transparent;
+  border: none;
+  outline: none;
+}
+
+#workspaces button.active {
+  color: #f2f2f2;
+}
+
+#cpu {
+  margin-left: 5px;
+  margin-right: 5px;
+}
+
+
+/* --- Center Modules ---*/
+#clock {
+  background-color: #080808;
+  padding: 0.3rem 0.7rem;
+  margin: 5px 0px;
+  border-radius: 0px;
+  min-width: 0;
+  border: 1px solid #f2f2f2;
+}
+
+
+/* --- Right Modules --- */
+#bluetooth,
+#network,
+#pulseaudio,
+#backlight,
+#battery,
+#custom-power {
+  background-color: #080808;
+  padding: 0.3rem 0.7rem;
+  margin: 5px 0px; 
+  border-radius: 0;
+  min-width: 0;
+  border: 1px solid #f2f2f2;
+}
+
+#network,
+#pulseaudio,
+#backlight {
+  border-left: none;
+  border-right: none;
+}
+
+#bluetooth {
+  color: #888888;
+  margin-left: 0px;
+  border-right: none;
+}
+
+#bluetooth.on {
+  color: #2196f3;
+}
+
+#bluetooth.connected {
+  color: #99d1db;
+}
+
+#network {
+  color: #f2f2f2;
+}
+
+#network.disconnected {
+  color: #e78284;
+}
+
+#battery {
+  margin-right: 7px;
+  border-left: none;
+}
+
+#battery.charging {
+  color: #a6d189;
+}
+
+#battery.warning:not(.charging) {
+  color: #e78284;
+}
+
+#custom-power {
+  margin-right: 5px;
+  border-radius: 5px;
+  color: #e78284;
+}
