@@ -5,8 +5,8 @@
 
     "modules-left": [
         "hyprland/workspaces",
-	    "cpu",
-	    "memory"
+        "cpu",
+        "memory"
     ],
 
     "modules-center": [
@@ -28,6 +28,8 @@
     "hyprland/workspaces": {
         "format": "{name}: {icon}",
         "format-icons": {
+            "active": "",
+            "default": ""
         }
     },
 
@@ -43,7 +45,7 @@
         "format": "  {used:0.1f}G/{total:0.1f}G"
     },
 
-
+    
     /* --- Center Modules --- */
 
     "clock": {

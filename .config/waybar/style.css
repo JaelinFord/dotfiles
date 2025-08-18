@@ -24,7 +24,7 @@
   background-color: #080808;
   padding: 0.3rem 0.7rem;
   margin: 5px 0px;
-  border-radius: 0px;
+  border-radius: 3px;
   min-width: 0;
   border: 1px solid #f2f2f2;
 }
@@ -57,7 +57,7 @@
   background-color: #080808;
   padding: 0.3rem 0.7rem;
   margin: 5px 0px;
-  border-radius: 0px;
+  border-radius: 3px;
   min-width: 0;
   border: 1px solid #f2f2f2;
 }
@@ -73,7 +73,7 @@
   background-color: #080808;
   padding: 0.3rem 0.7rem;
   margin: 5px 0px; 
-  border-radius: 0;
+  border-radius: 0px;
   min-width: 0;
   border: 1px solid #f2f2f2;
 }
@@ -89,6 +89,8 @@
   color: #888888;
   margin-left: 0px;
   border-right: none;
+  border-top-left-radius: 3px;
+  border-bottom-left-radius: 3px;
 }
 
 #bluetooth.on {
@@ -110,6 +112,8 @@
 #battery {
   margin-right: 7px;
   border-left: none;
+  border-top-right-radius: 3px;
+  border-bottom-right-radius: 3px;
 }
 
 #battery.charging {
@@ -122,6 +126,6 @@
 
 #custom-power {
   margin-right: 5px;
-  border-radius: 5px;
+  border-radius: 3px;
   color: #e78284;
 }
